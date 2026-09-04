@@ -1,70 +1,171 @@
-<h2 align="left">Hi 👋! My name is Nitesh Karki</h2>
+<div align="center">
 
-###
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00D4FF&height=230&section=header&text=Hey,%20I'm%20Nitesh%20Karki&fontSize=48&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20crafting%20fast,%20scalable%20web%20experiences&descAlignY=58&descSize=17" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%F0%9F%92%BB;Next.js+%2B+React+%2B+NestJS+Enthusiast;Turning+Ideas+Into+Real+Products+%F0%9F%9A%80;Open+to+Work+%E2%9C%A8" alt="Typing SVG" />
+
+<br/>
+
+<a href="#"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"/></a>
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Nitesh511&color=00D4FF&style=flat-square&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/Nitesh511?label=Followers&style=flat-square&color=6C63FF)
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+## 🧑‍💻 About Me
+
+```yaml
+name: Nitesh Karki
+role: Full Stack Developer
+focus: Next.js · React · NestJS · PostgreSQL
+currently_building: Real-world production-ready apps
+looking_for: Freelance projects & full-time opportunities
+fun_fact: Ships clean code with strong typing & scalable architecture
+```
+
+- 🚀 I build **end-to-end web applications** — from pixel-perfect UI to production-grade APIs
+- 🧠 Deep focus on **type-safe, scalable architecture** using Prisma + PostgreSQL
+- 🔐 Comfortable implementing **secure authentication** with OAuth
+- ⚡ Efficient state & server-data handling with **RTK Query** and **TanStack Query**
+- 🎨 Pixel-perfect, responsive UI with **Tailwind CSS**
+- 📚 Constantly learning, constantly shipping
+- 💼 **Currently open to freelance work & full-time roles**
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+## 🛠️ Tech Arsenal
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nitesh511&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Nitesh511&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+
+### Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,js,html,css&theme=dark" /><br/><br/>
+
+### Backend & Database
+<img src="https://skillicons.dev/icons?i=nestjs,nodejs,prisma,postgres,mongodb,mysql&theme=dark" /><br/><br/>
+
+### Data Layer & Auth
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white"/>
+<img src="https://img.shields.io/badge/RTK_Query-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
+<img src="https://img.shields.io/badge/OAuth_2.0-4285F4?style=for-the-badge&logo=auth0&logoColor=white"/><br/><br/>
+
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,npm,figma,androidstudio,py,vscode,postman&theme=dark" />
+
 </div>
 
-###
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
 
-<img align="right" height="150" src="https://c4.wallpaperflare.com/wallpaper/754/541/105/one-piece-monkey-d-luffy-hd-wallpaper-preview.jpg"  />
+## 📊 GitHub Analytics
 
-###
+<div align="center">
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="30" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="30" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="30" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cucumber/cucumber-plain.svg" height="30" alt="cucumber logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="30" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="30" alt="linkedin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
+<img src="https://github-readme-stats.vercel.app/api?username=Nitesh511&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9" height="165" alt="stats graph" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitesh511&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=c9d1d9" height="165" alt="languages graph" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nitesh511&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="streak stats" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nitesh511&theme=tokyo-night&bg_color=0D1117&color=00D4FF&line=00D4FF&point=ffffff&hide_border=true" width="90%" alt="activity graph"/>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Nitesh511&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&row=1" alt="trophies"/>
+
 </div>
 
-###
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
 
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚔 Police Management System
+Digitizes police station operations — case records, complaint filing, officer/duty management, and criminal record tracking with strict role-based access control.
+
+`Next.js` `NestJS` `PostgreSQL` `Prisma` `OAuth` `Tailwind CSS`
+
+</td>
+<td width="50%" valign="top">
+
+### ☕ Cafe Management System
+All-in-one platform for running a cafe — menu & inventory management, order placing/tracking, table reservations, and an admin dashboard with sales insights.
+
+`React` `NestJS` `RTK Query` `PostgreSQL` `Prisma` `Tailwind CSS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ Insurance Website
+Customer-facing platform to browse policies, calculate premiums, apply online, and manage claims — with secure authentication protecting account & policy data.
+
+`Next.js` `NestJS` `OAuth` `PostgreSQL` `Prisma` `TanStack Query`
+
+</td>
+<td width="50%" valign="top">
+
+### ✈️ Travel Booking Website
+Browse destinations and packages, check availability, and book trips online — fast, responsive UI with smooth server-state handling.
+
+`Next.js` `React` `Tailwind CSS` `TanStack Query` `Redux Toolkit`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Student Learning Platform
+E-learning website for students to browse courses, track progress, and access learning materials — clean, mobile-friendly UI on a scalable backend.
+
+`Next.js` `NestJS` `Prisma` `PostgreSQL` `RTK Query` `Tailwind CSS`
+
+</td>
+<td width="50%" valign="top">
+
+### ➕ Your Next Big Idea
+This spot is reserved for what you build next.
+
+`Next.js` `NestJS` `Prisma` `PostgreSQL`
+
+</td>
+</tr>
+</table>
+
+> 💡 Add `[Live Demo]` and `[Source Code]` links to each project above — clickable proof of work converts views into interviews.
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+## 📈 Contribution Graph
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Nitesh511/Nitesh511/output/github-contribution-grid-snake-dark.svg" alt="snake animation" width="90%"/>
 </div>
 
-###
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
 
+<div align="center">
 
+## 📫 Let's Build Something Great Together
 
-###
+**I'm actively open to freelance projects and full-time roles — let's talk!**
+
+<a href="#"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
+<br/><br/>
+
+<i>"Code is like humor. When you have to explain it, it's bad." — Cory House</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:6C63FF&height=120&section=footer" width="100%"/>
+
+</div>
