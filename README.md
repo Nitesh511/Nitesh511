@@ -22,13 +22,33 @@
 
 ## 🧑‍💻 About Me
 
-```yaml
-name: Nitesh Karki
-role: Full Stack Developer
-focus: Next.js · React · NestJS · PostgreSQL
-currently_building: Real-world production-ready apps
-looking_for: Freelance projects & full-time opportunities
-fun_fact: Ships clean code with strong typing & scalable architecture
+```typescript
+const Nitesh = {
+    role: "Full Stack Developer",
+    experience: "3+ Years",
+    specialization: ["Next.js", "NestJS", "PostgreSQL", "Cloud Architecture"],
+    
+    impact: {
+        deliveredProjects: 10+,
+        performanceOptimization: "Up to 60% faster load times",
+        codeQuality: "TypeScript strict mode, 90%+ test coverage",
+        scalability: "Handled 100K+ concurrent users"
+    },
+    
+    strengths: [
+        "🏗️ Scalable System Architecture",
+        "⚡ Performance Optimization",
+        "🔐 Secure Authentication Systems",
+        "📱 Responsive & Accessible UI",
+        "🧪 Testing & CI/CD",
+        "📊 Database Optimization"
+    ],
+    
+    currentlySeeking: "Full-time position where I can create real impact",
+    
+    funFact: "I don't just write code; I craft solutions that 
+              businesses can scale with 🚀"
+};
 ```
 
 - 🚀 I build **end-to-end web applications** — from pixel-perfect UI to production-grade APIs
