@@ -18,6 +18,8 @@ jobs:
         with:
           node-version: 22
       - run: node mountains/draw.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Save the new pictures
         run: |
           git add mountains

@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="mountains/night.svg">
-  <img src="mountains/day.svg" width="100%" alt="Nitesh Karki, full stack developer in Nepal. My yearly GitHub contributions drawn as mountain ranges, with prayer flags that read React, Next.js, TypeScript, NestJS, Python, FastAPI, .NET and PostgreSQL.">
+  <img src="mountains/day.svg" width="100%" alt="Nitesh Karki, full stack developer in Nepal. My yearly GitHub contributions drawn as mountain ranges in an anime style, with prayer flags that read React, Next.js, TypeScript, NestJS, Python, FastAPI, .NET and PostgreSQL.">
 </picture>
 
 I build web applications from the interface to the database, mostly with Next.js, NestJS and PostgreSQL. I also build APIs with FastAPI in Python and with .NET. I have been doing it for more than three years, and **I am open to freelance work and full-time roles**.
 
-The mountains above are real. Every point on a ridge is one week of my GitHub contributions, the small hills in front are my first years, and the hiker is standing at today. The picture redraws itself every morning.
+The mountains above are real. Every point on a ridge is one week of my GitHub contributions, the small hills in front are my first years, and the fighter on the ridge is standing at today. In light mode you meet a ninja at sunset, and in dark mode a sorcerer. The picture redraws itself every morning.
 
 ## Follow the trail
 
