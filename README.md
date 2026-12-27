@@ -2,9 +2,11 @@
   <img src="hero.webp" width="100%" alt="Blue and red energy collide, turn purple and burst into the name Nitesh Karki, full stack developer in Nepal.">
 </a>
 
-I build web applications from the interface to the database. **I am open to freelance work and full-time roles.**
+I build web applications from the interface to the database. **I am open to freelance work and full-time roles.** You can reach me through [my website](https://nitesh-karki.com.np) or on [LinkedIn](https://www.linkedin.com/in/nitesh-karki-8bba1b203/).
 
 The scene above has 1,108 sparks, one for each GitHub contribution I made in the last year. I built it with Three.js. [Open the live version](https://nitesh511.github.io/Nitesh511/) and drag to look around.
+
+<a href="https://nitesh-karki.com.np"><img src="cards/website.webp" width="100%" alt="nitesh-karki.com.np. My portfolio works like a Mac desktop. Open the apps, play the game and read my CV."></a>
 
 ## What I work with
 
@@ -14,21 +16,69 @@ The scene above has 1,108 sparks, one for each GitHub contribution I made in the
 
 ## Websites
 
-| Project | What it is | Open it |
-| :-- | :-- | :-- |
-| **ShikshaGPT** | AI tutor that follows the local school syllabus | [shiksha-gpt.com](https://shiksha-gpt.com) |
-| **BikeGauge** | Catalog of motorcycles and scooters sold in Nepal, with local prices and 360° views | [bike-dekho-phi.vercel.app](https://bike-dekho-phi.vercel.app) |
-| **Chule Adventure** | Trekking agency site with routes, altitudes, prices and date requests | [chuleadventuretalesandtrails.com](https://www.chuleadventuretalesandtrails.com) |
-| **CD Consulting** | Company site for a Nepali tax and bookkeeping firm | [cd-consulting.vercel.app](https://cd-consulting.vercel.app) |
-| **Interview Board** | 651 developer interview questions, each answered with a picture that plays | [interview-quesations.vercel.app](https://interview-quesations.vercel.app) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://shiksha-gpt.com"><img src="cards/shiksha-gpt.webp" width="100%" alt="ShikshaGPT"></a>
+<p>AI learning platform for students, teachers and parents in Nepal. I lead the build at Lioris AI.</p>
+<p><sub>Next.js, FastAPI, MySQL</sub></p>
+<p><a href="https://shiksha-gpt.com"><b>Open the site</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://bike-dekho-phi.vercel.app"><img src="cards/bike-gauge.webp" width="100%" alt="BikeGauge"></a>
+<p>Every motorcycle and scooter sold in Nepal, with local prices, comparison and 360° views.</p>
+<p><sub>Next.js, React</sub></p>
+<p><a href="https://bike-dekho-phi.vercel.app"><b>Open the site</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.chuleadventuretalesandtrails.com"><img src="cards/chule-adventure.webp" width="100%" alt="Chule Adventure"></a>
+<p>Client site for a trekking agency. Travellers compare routes, and the team runs it from a dashboard.</p>
+<p><sub>Next.js, Supabase, Redux Toolkit</sub></p>
+<p><a href="https://www.chuleadventuretalesandtrails.com"><b>Open the site</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://cd-consulting.vercel.app"><img src="cards/cd-consulting.webp" width="100%" alt="CD Consulting"></a>
+<p>Client site for a tax and bookkeeping firm, with a 3D account book that opens as you scroll.</p>
+<p><sub>Next.js, Three.js, GSAP</sub></p>
+<p><a href="https://cd-consulting.vercel.app"><b>Open the preview</b></a></p>
+</td>
+</tr>
+</table>
 
-## Mobile apps and games
+## Games, apps and tools
 
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| **Heli Dodge** | 3D helicopter game for Android. Drag to fly and dodge missiles and bombs | Three.js, TypeScript, Capacitor |
-| [**Paila**](https://nitesh511.github.io/paila-legal/) | Free app for steps, workouts, water and food. It works offline and needs no account | React Native, Expo |
-| [**30 Days**](https://github.com/Nitesh511/30-days-challange) | Android app for keeping daily habits for 30 days, on a paper wall calendar | React Native, Expo, TypeScript |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nitesh-karki.com.np/games/heli-dodge/"><img src="cards/heli-dodge.webp" width="100%" alt="Heli Dodge"></a>
+<p>3D helicopter game with five levels. Dodge missiles and rocks, and fire back.</p>
+<p><sub>Three.js, TypeScript, Web Audio</sub></p>
+<p><a href="https://nitesh-karki.com.np/games/heli-dodge/"><b>Play in the browser</b></a> &nbsp; <a href="https://nitesh-karki.itch.io/heli-dodge"><b>itch.io</b></a> &nbsp; <a href="https://nitesh-karki.com.np/downloads/Heli-Dodge-1.0.apk"><b>Android, 4 MB</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://nitesh511.github.io/paila-legal/"><img src="cards/paila.webp" width="100%" alt="Paila"></a>
+<p>Counts steps, records walks and logs water, food and weight. No sign-up and no ads.</p>
+<p><sub>React Native, Kotlin, SQLite</sub></p>
+<p><a href="https://nitesh511.github.io/paila-legal/"><b>About the app</b></a> &nbsp; <a href="https://nitesh-karki.com.np/downloads/Paila-1.0.0.apk"><b>Android, 73 MB</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Nitesh511/30-days-challange"><img src="cards/30-days.webp" width="100%" alt="30 Days"></a>
+<p>Finish your daily tasks for 30 days and cross each day off a paper calendar.</p>
+<p><sub>React Native, Expo, Skia</sub></p>
+<p><a href="https://github.com/Nitesh511/30-days-challange"><b>Read the code</b></a> &nbsp; <a href="https://nitesh-karki.com.np/downloads/30-Days-1.0.0.apk"><b>Android, 49 MB</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://interview-quesations.vercel.app"><img src="cards/interview-board.webp" width="100%" alt="Interview Board"></a>
+<p>651 developer interview questions, each answered with a picture that plays step by step.</p>
+<p><sub>JavaScript, SQLite</sub></p>
+<p><a href="https://interview-quesations.vercel.app"><b>Start practising</b></a></p>
+</td>
+</tr>
+</table>
 
 Most of this code is private. The rest is in my [52 public projects](https://github.com/Nitesh511?tab=repositories).
 
