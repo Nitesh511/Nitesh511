@@ -1,33 +1,39 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="mountains/night.svg">
-  <img src="mountains/day.svg" width="100%" alt="Nitesh Karki, full stack developer in Nepal. My yearly GitHub contributions drawn as mountain ranges in an anime style, with prayer flags that read React, Next.js, TypeScript, NestJS, Python, FastAPI, .NET and PostgreSQL.">
-</picture>
+<a href="https://nitesh511.github.io/Nitesh511/">
+  <img src="hero.webp" width="100%" alt="Blue and red energy collide, turn purple and burst into the name Nitesh Karki, full stack developer in Nepal.">
+</a>
 
-I build web applications from the interface to the database, mostly with Next.js, NestJS and PostgreSQL. I also build APIs with FastAPI in Python and with .NET. I have been doing it for more than three years, and **I am open to freelance work and full-time roles**.
+I build web applications from the interface to the database. **I am open to freelance work and full-time roles.**
 
-The mountains above are real. Every point on a ridge is one week of my GitHub contributions, the small hills in front are my first years, and the fighter on the ridge is standing at today. In light mode you meet a ninja at sunset, and in dark mode a sorcerer. The picture redraws itself every morning.
+The scene above has 1,108 sparks, one for each GitHub contribution I made in the last year. I built it with Three.js. [Open the live version](https://nitesh511.github.io/Nitesh511/) and drag to look around.
 
-## Follow the trail
+## What I work with
 
-Each sign opens the project.
-
-<p align="center">
-<a href="https://github.com/Nitesh511/30-days-challange"><img src="mountains/sign-30-days.svg" width="49%" alt="30 Days, 2026. Android habit app with a paper calendar."></a>
-<a href="https://interview-quesations.vercel.app"><img src="mountains/sign-interview-board.svg" width="49%" alt="Interview Board, 2026. Practise interviews with animated answers."></a>
-<a href="https://github.com/Nitesh511/IPL_WInner_Prediction"><img src="mountains/sign-ipl.svg" width="49%" alt="IPL Predictor, 2025. Cricket winner prediction in Python."></a>
-<a href="https://github.com/Nitesh511/Movie_Booking_App"><img src="mountains/sign-movie-booking.svg" width="49%" alt="Movie Booking, 2023. Ticket booking on the MERN stack."></a>
-<a href="https://github.com/Nitesh511/Final-android-application-"><img src="mountains/sign-shopwisely.svg" width="49%" alt="ShopWisely, 2023. Electronics store app in Dart and Node.js."></a>
-<a href="https://github.com/Nitesh511/Nitesh_calculator"><img src="mountains/sign-calculator.svg" width="49%" alt="Calculator, 2021. Where the trail started, in Python."></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,threejs,nestjs,py,fastapi,dotnet,postgres,prisma,mongodb&perline=12" alt="React, Next.js, TypeScript, Tailwind CSS, Three.js, NestJS, Python, FastAPI, .NET, PostgreSQL, Prisma, MongoDB">
 </p>
 
-## Larger systems I have built
+## Websites
 
-| Project | What it does | Built with |
+| Project | What it is | Open it |
 | :-- | :-- | :-- |
-| **Police management** | Case records, complaints, officer duties and criminal records, with access limited by role | Next.js, NestJS, PostgreSQL, Prisma, OAuth |
-| **Cafe management** | Menu, stock, orders, table reservations and sales reports in one place | React, NestJS, RTK Query, PostgreSQL, Prisma |
-| **Insurance website** | Compare policies, calculate premiums, apply online and manage claims | Next.js, NestJS, TanStack Query, PostgreSQL, Prisma |
-| **Travel booking** | Browse destinations, check availability and book trips | Next.js, TanStack Query, Redux Toolkit |
-| **Student learning platform** | Courses, study materials and progress tracking | Next.js, NestJS, RTK Query, PostgreSQL, Prisma |
+| **ShikshaGPT** | AI tutor that follows the local school syllabus | [shiksha-gpt.com](https://shiksha-gpt.com) |
+| **BikeGauge** | Catalog of motorcycles and scooters sold in Nepal, with local prices and 360° views | [bike-dekho-phi.vercel.app](https://bike-dekho-phi.vercel.app) |
+| **Chule Adventure** | Trekking agency site with routes, altitudes, prices and date requests | [chuleadventuretalesandtrails.com](https://www.chuleadventuretalesandtrails.com) |
+| **CD Consulting** | Company site for a Nepali tax and bookkeeping firm | [cd-consulting.vercel.app](https://cd-consulting.vercel.app) |
+| **Interview Board** | 651 developer interview questions, each answered with a picture that plays | [interview-quesations.vercel.app](https://interview-quesations.vercel.app) |
 
-I also work with Tailwind CSS, Prisma, Node.js, MongoDB, MySQL, Redux, Figma and Postman.
+## Mobile apps and games
+
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| **Heli Dodge** | 3D helicopter game for Android. Drag to fly and dodge missiles and bombs | Three.js, TypeScript, Capacitor |
+| [**Paila**](https://nitesh511.github.io/paila-legal/) | Free app for steps, workouts, water and food. It works offline and needs no account | React Native, Expo |
+| [**30 Days**](https://github.com/Nitesh511/30-days-challange) | Android app for keeping daily habits for 30 days, on a paper wall calendar | React Native, Expo, TypeScript |
+
+Most of this code is private. The rest is in my [52 public projects](https://github.com/Nitesh511?tab=repositories).
+
+## Other systems I have built
+
+- **Police management:** case records, complaints and officer duties, with access limited by role. Next.js, NestJS, PostgreSQL.
+- **Cafe management:** menu, stock, orders, reservations and sales reports. React, NestJS, PostgreSQL.
+- **Insurance website:** compare policies, calculate premiums and manage claims. Next.js, NestJS, PostgreSQL.
