@@ -1,0 +1,28 @@
+name: Redraw the mountains
+
+on:
+  schedule:
+    - cron: '20 0 * * *' # 06:05 in Nepal
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node mountains/draw.mjs
+      - name: Save the new pictures
+        run: |
+          git add mountains
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Redraw the mountains'
+          git push
